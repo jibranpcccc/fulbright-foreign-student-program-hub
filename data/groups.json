@@ -1,5 +1,24 @@
 [
   {
+    "id": "fulbright-foreign-student-program-hub-reddit-26",
+    "title": "r/smallbusiness Online Strategy",
+    "platform": "Reddit",
+    "category": "Business Scaling",
+    "memberCount": "2,400,000+ members",
+    "description": "Structuring affiliate operations into formal business entities, tax deductions, and international merchant banking.",
+    "joinUrl": "https://www.reddit.com/r/smallbusiness/",
+    "tags": [
+      "smallbusiness",
+      "entities",
+      "taxes",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "fulbright-foreign-student-program-hub-telegram-25",
     "title": "Performance Marketing Wire Telegram",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1328,24 +1347,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "fulbright-foreign-student-program-hub-reddit-26",
-    "title": "r/smallbusiness Online Strategy",
-    "platform": "Reddit",
-    "category": "Business Scaling",
-    "memberCount": "2,400,000+ members",
-    "description": "Structuring affiliate operations into formal business entities, tax deductions, and international merchant banking.",
-    "joinUrl": "https://www.reddit.com/r/smallbusiness/",
-    "tags": [
-      "smallbusiness",
-      "entities",
-      "taxes",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fulbright-foreign-student-program-hub-reddit-27",
